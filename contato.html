@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato</title>
+    <link rel="stylesheet" href="contato.css" />
+  </head>
+  <body data-page="contact">
+    <div class="language-selector">
+        <button id="lang-pt" class="lang-button active" data-lang="pt-br">PT-BR</button>
+        <button id="lang-en" class="lang-button" data-lang="en">EN</button>
+        <button id="lang-es" class="lang-button" data-lang="es">ES</button>
+    </div>
+    <div class="container">
+      <h1 id="contact-title">Contato</h1>
+      <p id="contact-description">Entre em contato conosco através do formulário abaixo:</p>
+      <form action="#" method="POST">
+        <div class="form-group">
+          <label for="nome" id="label-name-contact">Nome Completo:</label>
+          <input type="text" id="nome" name="nome" required data-placeholder-pt="" data-placeholder-en="" data-placeholder-es="">
+        </div>
+        <div class="form-group">
+          <label for="email" id="label-email-contact">E-mail:</label>
+          <input type="email" id="email" name="email" required data-placeholder-pt="" data-placeholder-en="" data-placeholder-es="">
+        </div>
+        <div class="form-group">
+          <label for="assunto" id="label-subject-contact">Assunto:</label>
+          <input type="text" id="assunto" name="assunto" required data-placeholder-pt="" data-placeholder-en="" data-placeholder-es="">
+        </div>
+        <div class="form-group">
+          <label for="mensagem" id="label-message-contact">Mensagem:</label>
+          <textarea id="mensagem" name="mensagem" rows="5" required data-placeholder-pt="Deixe sua mensagem aqui..." data-placeholder-en="Leave your message here..." data-placeholder-es="Deje su mensaje aquí..."></textarea>
+        </div>       
+        <div class="form-group checkbox">
+          <input type="checkbox" id="termos" name="termos" required />
+          <label for="termos" id="label-terms-contact">Concordo com os Termos e Condições</label>
+        </div>
+        <button type="submit" id="submit-button-contact">Enviar Mensagem</button>
+      </form>
+    </div>
+    <script src="contato-script.js"></script>
+</body>
+</html>

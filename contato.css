@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    flex-direction: column; /* Alinha os itens em coluna para o seletor de idioma e o container */
+}
+
+.language-selector {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.lang-button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.lang-button:hover {
+    background-color: #0056b3;
+}
+
+.lang-button.active {
+    background-color: #0056b3;
+    border: 1px solid #004085;
+}
+
+.container {
+    background-color: #ffffff;  
+    padding: 40px;              
+    width: 100%;
+    max-width: 600px;           
+    margin: 0 auto;             
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+
+textarea{
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    resize:vertical;
+}
+button{
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+button:hover{
+    background-color: #0056b3;
+}
+
+.form-group.checkbox{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+}
+
+input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+    margin-right: 12px;
+    cursor: pointer;
+    accent-color: #007BFF;
+}
+
+.form-group.checkbox label{
+    display: inline;
+    margin-bottom: 0;
+    font-weight: normal;
+    cursor: pointer;
+    color: #333;
+}
+
+.form-group.checkbox:hover{
+    background-color: #f0f0f0;
+    border-color: #007BFF;
+}
+
+p{
+    text-align:center;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px){
+    .container{
+        padding: 20px;
+        max-width: 100%;
+    }
+}
